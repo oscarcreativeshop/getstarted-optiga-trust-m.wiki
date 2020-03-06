@@ -62,51 +62,17 @@ The following interface/connection is done among the above components:
 
 ![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/xmc1400-xtreme-features-io.png)
 
-**XMC4800 IoT Connectivity kit Components**
-
-| No | Item | Description
-| ------------- | ----- | ----------- | 
-| 1     | DC Supply| Power supply of 5V is provided by connecting to Micro USB connector. | 
-| 2     | Arduino compatible connector | External interface to connect to Arduino Shields. | 
-| 3     | mikroBUS socket  | Socket to connect to WiFi ESP click module from MikroElektronica. | 
-| 4     | On-board debug probe  | Supports Serial Wire Debug and UART communication for debugging and logging purposes. | 
-
-The pin headers for Arduino shields can be used for GPIOs or signal interface as well. Arduino compatible connector supports I2C, UART and SPI interfaces among others. 
-
-**XMC4800 IoT Connectivity kit I2C Pin Information**
-
-| No | Description| Pin
-| ------------- | ----- | ----------- | 
-| 1     | I2C SCL| P0.8 | 
-| 2     | I2C SDA | P1.5 | 
-| 3     | RST  | P0.6 |  
-
 [Top](#top)
 
-#### My IoT Adapter
+#### OPTIGA™ Trust M Feather Wing
 
-The My IoT adapter is an evaluation board that allows users to easily combine different Shield2Go boards to Arduino compliant ecosystem, for fast evaluation of IoT systems. With its solderless connectors, it allows users to easily stack Shield2Go boards instead of soldering it. The shield design is derived from XMC2Go evaluation board.
+The OPTIGA™ Feather Wing™ board provide a standardized form factor that is compatible with Adafruit's Feather Wing™ alike boards,  allowing a ‘plug and play’ approach for easy prototyping.
 
-![](https://github.com/Infineon/Assets/blob/master/Pictures/optiga_trust_m_myiot_adapter.png)
+![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/optiga-feather-features-io.png)
 
-My IoT adapter features are as follows:
-  * Provide power supply and connectivity for Shield2Go 
-  * Level shifting handling capabilities between CMOS 3.3V and TTL 5V. 
-    * Solder bridges to selectively deactivate level shifting. 
-    * Additional pins enable setting the reference voltages for level shifting.
-  * Separate power control switches for Socket 1 and Socket 2. Socket 1 is independently controllable while Socket 2 and 3 share pins to underlying control board.
+The OPTIGA™ Feather Wing™ is equipped with OPTIGA™ Trust M security chip. It allows users to develop system solutions by combining Shield2Go with My IoT adapter and XMC.
 
-[Top](#top)
-
-#### Shield2Go Security OPTIGA™ Trust M
-
-Shield2Go boards are equipped with featured Infineon ICs and provide a standardized form factor and pin layout, allowing a ‘plug and play’ approach for easy prototyping.
-
-![](https://github.com/Infineon/Assets/blob/master/Pictures/OPTIGA_Trust_M_Shield2Go%2002.jpg)
-
-The OPTIGA™ Trust M Shield2Go is equipped with OPTIGA™ Trust M security chip. It allows users to develop system solutions by combining Shield2Go with My IoT adapter and XMC.
-
-_Note: Ensure no voltage supplied to any of the pins exceeds the abolsute maximum rating of Vcc + 0.3 V._
+_Note: Ensure no voltage supplied to any of the pins exceeds the XMC1400 XTREME End-to-End Security Connectivity Kit abolsute maximum rating of 3.3 V._
 
 [Top](#top)
 
