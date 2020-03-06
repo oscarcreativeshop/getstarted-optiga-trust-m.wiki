@@ -56,11 +56,11 @@ The following interface/connection is done among the above components:
 
 #### Overall Setup
 
-![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/xtreme-connectivity-kit-4.png)
+![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/xtreme-connectivity-kit-5.png)
 
-#### XMC4800 IoT Connectivity Kit
+#### XMC1400 XTREME Kit
 
-![](https://github.com/Infineon/Assets/raw/master/Pictures/optiga_trust_m_xmc4800iotkit_overview.jpg)
+![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/xmc1400-xtreme-features-io.png)
 
 **XMC4800 IoT Connectivity kit Components**
 
