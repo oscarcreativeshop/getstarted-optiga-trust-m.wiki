@@ -95,20 +95,21 @@ _Note: Ensure no voltage supplied to any of the pins exceeds the XMC1400 XTREME 
 
 #### Flash the binary
 
-1. Power up the kit by connecting Micro USB cable between PC and Debugger micro USB (**X101** Port on the board).
+1. Power up the kit by connecting Micro USB cable between PC and Debugger micro USB.
 1. Run JFlashLite.exe from JLink installation folder. It shows a notice window. Click OK.
 1. Click on **Device** to select a target device
-    1. Select Infineon as Manufacturer and Device as XMC4800-2048, and then click OK
-1. Select hex file (`bin/xmc4800_optiga_example.hex`) to be flashed under **Data File** and click on **Program Device**. It then shows the programming progress window.
+    1. Select Infineon as Manufacturer and Device as XMC1404-200, and then click OK
+1. Select hex file (`bin/xmc1400_optiga_example.hex`) to be flashed under **Data File** and click on **Program Device**. It then shows the programming progress window.
 1. Flash download completed
 
 #### Logger setup
 
-1. Connect the micro USB cable between PC and micro USB port (**X100** Port on the board).
-1. Reset the XMC4800 by pressing the reset button.
-1. Open Tera Trem and select the COM port with name “Communications Port”. 
-    1. **Note: You might need to bind the Windows serial driver(usbser.sys) with USBD_VCOM device. For this you can point to the driver.inf file in the folder path:** `xmc4800_iot_kit\common\Dave\Generated\USBD_VCOM\inf\`
-1. Configure COM port with 9600 8N1
+1. Connect OPTIGA™ Trust M Feather Wing to XMC1400 XTREME board using header P6.
+1. Connect the MikroClick™ ESP8266 WiFi module to XMC1400 XTREME board using MikroBus Header.
+1. Connect the XMC1400 XTREME board to the computer using a micro-usb cable.
+1. Verify the COM port assigned to the XMC1400 XTREME board.
+1. Open a Terminal window.
+1. Configure COM port with 38400 8N1
 1. Once connected, the terminal displays the text “Press any key to start example demonstration”.
 1. The logs of the example execution are displayed along with status of each example as Passed or Failed
 <details> <summary> Sample output with `optiga --selftest` command  </summary> 
