@@ -1,4 +1,4 @@
-# Get Started with OPTIGA™ Trust M Evaluation Kit
+# Get Started with XMC1400 XTREME End to End Security Connectivity Kit
 
 <a name="top"></a>
 
@@ -8,9 +8,8 @@
 * [System Overview](#system-overview)
   * [Hardware Setup](#hardware-setup)
     * [Overall Setup](#overall-setup)
-    * [XMC4800 IoT Connectivity Kit](#xmc4800-iot-connectivity-kit)
-    * [My IoT Adapter](#my-iot-adapter)
-    * [Shield2Go Security OPTIGA™ Trust M](#shield2go-security-optiga-trust-m)
+    * [XMC1400 XTREME End to End Security Connectivity Kit](#)
+    * [OPTIGA™ Trust M Feather Wing](#)
 * [Using OPTIGA™ Trust M](#using-optiga-trust-m)
   * [Quickstart](#quickstart)
     * [Flash the binary](#flash-the-binary)
@@ -37,19 +36,17 @@ This section explains the basic components required for the system setup.
 
 ### System Overview
 
-![](https://github.com/Infineon/Assets/raw/master/Pictures/optiga_trust_m_xmc4800iotkit.png)
+![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/xtreme-connectivity-kit-3.png)
 
 This system consists of the following components:
-1. XMC4800 IoT Connectivity Kit v1.0 from 
-    * The XMC4800 IoT Connectivity Kit is an evaluation board with XMC4800 Microcontroller from Infineon. For more information refer document [1].
+1. XMC1400 XTREME End-to-End Security Connectivity Kit from 
+    * The XMC1400 XTREME End-to-End Security Connectivity Kit is an evaluation board with XMC1404 Microcontroller from Infineon. For more information refer document [1].
     * It can connect to a WiFi access point using WiFi ESP click module.
-    * It is used as a reference platform to simulate the Host.
-    * It interacts with secure element via I2C.
-2. My IoT Adapter
-    * It acts as a gateway to add Shield2Go boards onto XMC4800 IoT Connectivity Kit V1.0. 
-3. OPTIGA™ Trust M Security Shield2Go
-    * Shield2Go board contains OPTIGA™ Trust M chip. It is compatible with Arduino Uno along with Infineon’s My IoT adapter.
- 
+    * It is used as a reference platform acting as the Host controller.
+    * It interacts with OPTIGA™ Trust M secure element via I2C.
+2. OPTIGA™ Trust M Feather Wing
+    * OPTIGA™ Trust M Feather Wing contains OPTIGA™ Trust M chip. It is compatible with Adafruit Feather Wing alike boards. 
+
 The following interface/connection is done among the above components:
     * Micro USB data cable (with Data line) from PC is connected to XMC to supply power.
 
