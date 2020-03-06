@@ -56,7 +56,7 @@ The following interface/connection is done among the above components:
 
 #### Overall Setup
 
-![](https://github.com/Infineon/Assets/raw/master/Pictures/OPTIGA_Trust_M_Eval_Kit%2002.jpg)
+![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/xtreme-connectivity-kit-4.png)
 
 #### XMC4800 IoT Connectivity Kit
 
