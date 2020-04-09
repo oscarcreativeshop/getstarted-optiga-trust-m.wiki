@@ -109,7 +109,7 @@ _Note: Ensure no voltage supplied to any of the pins exceeds the XMC1400 XTREME 
 1. Connect the XMC1400 XTREME board to the computer using a micro-usb cable.
 1. Verify the COM port assigned to the XMC1400 XTREME board.
 1. Open a Terminal window.
-1. Configure COM port with 38400 8N1
+1. Configure COM port with 115200 8N1
 1. Once connected, the terminal displays the text “Press any key to start example demonstration”.
 1. The logs of the example execution are displayed along with status of each example as Passed or Failed
 <details> <summary> Sample output with `optiga --selftest` command  </summary> 
@@ -157,7 +157,7 @@ This section explains the steps to build and debug OPTIGA™ Trust M example app
 [Top](#top)
 ### Debug OPTIGA™ Trust M Example Application Project with DAVE™
 
-1. Make the connections among XMC4800 IoT Connectivity Kit, My IoT Adapter and OPTIGA™ Shield2Go.
+1. Make the connections among XMC1400 XTREME Connectivity Kit, OPTIGA™ Trust M Feather Wing.
 2. Power up the kit by connecting Micro USB cable between PC and Debugger micro USB port (**X100** Port on the board)
 3. Import example application project into DAVE IDE, by navigating through **File** -> **Import**. In Import pop-up, select Existing Projects into Workspace under General and then click Next.
 4. Browse to `<INSTALLDIR>\xmc4800_iot_kit\dave4` for Select root directory, select xmc4800_optiga_example and then click Finish. 
@@ -166,9 +166,9 @@ This section explains the steps to build and debug OPTIGA™ Trust M example app
 7. Build the project in debug configuration. It should be error free.
 8. Before launching the debugger, ensure that values are properly updated for variables like jlink_gdbserver and jlink_path. Navigate through **Window **-> **Preferences **-> **Run/Debug** -> **String Substitution** and update values if there is a need.
 9. Launch debugger for debug of example application by clicking on bug symbol.
-![](https://github.com/Infineon/Assets/raw/master/Pictures/optiga_trust_m_howto_debug.png)
+![](https://github.com/Infineon/Assets/raw/master/Pictures/XTREME_1400_Dave_Debug_1.png)
 10. Create a debug configuration and then click on Debug.
-![](https://github.com/Infineon/Assets/raw/master/Pictures/optiga_trust_m_howto_debug_2.png)
+![](https://github.com/Infineon/Assets/raw/master/Pictures/XTREME_1400_Dave_Debug_2.png)
 11. If Window prompts to confirm the perspective switch, check the Remember my decision, and click yes.
 12. Start the debugger.
 ![](https://github.com/Infineon/Assets/raw/master/Pictures/optiga_trust_m_howto_debug_3.png)
@@ -199,7 +199,7 @@ To execute the example without shielded connection, disable the macro OPTIGA_COM
 
 | No | Problem | Possible reason | Solution |
 | ------------- |-----| ----------- | ---- |
-| 1     | The Green LED light is “Not on” on XMC4800 IoT Connectivity kit  | No power supply | Verify that power supply is connected to XMC4800 IoT Connectivity kit. |
+| 1     | The RED LED light is “Not on” on XMC1400 XTREME Connectivity kit  | No power supply | Verify that power supply is connected to XMC1400 IoT Connectivity kit. |
 | 2     | CDC port not detected  | SW not correctly installed | In device manager, click on the malfunctioning CDC port and select to manually install the driver. Provide directory as C:\ for path to install the driver. |
 | 3     | Problem occurred during debugger launch   | Debug session is not terminated | Go to Debug perspective and remove all terminated launches. |
 
