@@ -166,7 +166,7 @@ This section explains the steps to build and debug OPTIGA™ Trust M example app
 7. Build the project in debug configuration. It should be error free.
 8. Before launching the debugger, ensure that values are properly updated for variables like jlink_gdbserver and jlink_path. Navigate through **Window **-> **Preferences **-> **Run/Debug** -> **String Substitution** and update values if there is a need.
 9. Launch debugger for debug of example application by clicking on bug symbol.
-
+![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/optiga_trust_m_howto_debug.png)
 10. Create a debug configuration and then click on Debug.
 ![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/XTREME1400_DAVE_Debug_1.png)
 11. If Window prompts to confirm the perspective switch, check the Remember my decision, and click yes.
