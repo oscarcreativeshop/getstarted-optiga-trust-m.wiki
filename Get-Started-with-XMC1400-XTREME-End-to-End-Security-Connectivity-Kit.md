@@ -166,12 +166,12 @@ This section explains the steps to build and debug OPTIGA™ Trust M example app
 7. Build the project in debug configuration. It should be error free.
 8. Before launching the debugger, ensure that values are properly updated for variables like jlink_gdbserver and jlink_path. Navigate through **Window **-> **Preferences **-> **Run/Debug** -> **String Substitution** and update values if there is a need.
 9. Launch debugger for debug of example application by clicking on bug symbol.
-![](hhttps://github.com/oscarcreativeshop/Assets/blob/master/Pictures/XTREME1400_DAVE_Debug_1.png)
+
 10. Create a debug configuration and then click on Debug.
-![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/XTREME1400_DAVE_Debug_2.png)
+![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/XTREME1400_DAVE_Debug_1.png)
 11. If Window prompts to confirm the perspective switch, check the Remember my decision, and click yes.
 12. Start the debugger.
-![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/optiga_trust_m_howto_debug_3.png)
+![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/XTREME1400_DAVE_Debug_2.png)
 13. Refer to the [Logger Setup section](#logger-setup) to setup the USB, but skip the "Reset the board" step
 
 [Top](#top)
