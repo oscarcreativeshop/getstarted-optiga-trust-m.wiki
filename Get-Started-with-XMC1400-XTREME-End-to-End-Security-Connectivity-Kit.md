@@ -168,10 +168,10 @@ This section explains the steps to build and debug OPTIGA™ Trust M example app
 9. Launch debugger for debug of example application by clicking on bug symbol.
 ![](https://github.com/Infineon/Assets/raw/master/Pictures/XTREME_1400_Dave_Debug_1.png)
 10. Create a debug configuration and then click on Debug.
-![](https://github.com/Infineon/Assets/raw/master/Pictures/XTREME_1400_Dave_Debug_2.png)
+![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/XTREME_1400_Dave_Debug_2.png)
 11. If Window prompts to confirm the perspective switch, check the Remember my decision, and click yes.
 12. Start the debugger.
-![](https://github.com/Infineon/Assets/raw/master/Pictures/optiga_trust_m_howto_debug_3.png)
+![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/optiga_trust_m_howto_debug_3.png)
 13. Refer to the [Logger Setup section](#logger-setup) to setup the USB, but skip the "Reset the board" step
 
 [Top](#top)
