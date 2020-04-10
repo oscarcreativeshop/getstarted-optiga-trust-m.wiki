@@ -8,7 +8,7 @@
 * [System Overview](#system-overview)
   * [Hardware Setup](#hardware-setup)
     * [Overall Setup](#overall-setup)
-    * [XMC1400 XTREME End to End Security Connectivity Kit](#)
+    * [XMC1400 XTREME Connectivity Kit](#)
     * [OPTIGA™ Trust M Feather Wing](#)
 * [Using OPTIGA™ Trust M](#using-optiga-trust-m)
   * [Quickstart](#quickstart)
@@ -39,8 +39,8 @@ This section explains the basic components required for the system setup.
 ![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/xtreme-connectivity-kit-3.png)
 
 This system consists of the following components:
-1. XMC1400 XTREME End-to-End Security Connectivity Kit from 
-    * The XMC1400 XTREME End-to-End Security Connectivity Kit is an evaluation board with XMC1404 Microcontroller from Infineon. For more information refer document [1].
+1. XMC1400 XTREME Connectivity Kit from 
+    * The XMC1400 XTREME Connectivity Kit is an evaluation board with XMC1404 Microcontroller from Infineon. For more information refer document [1].
     * It can connect to a WiFi access point using WiFi ESP click module.
     * It is used as a reference platform acting as the Host controller.
     * It interacts with OPTIGA™ Trust M secure element via I2C.
