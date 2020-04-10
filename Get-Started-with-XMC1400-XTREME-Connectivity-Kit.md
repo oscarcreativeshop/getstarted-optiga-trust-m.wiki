@@ -1,4 +1,4 @@
-# Get Started with XMC1400 XTREME End to End Security Connectivity Kit
+# Get Started with XMC1400 XTREME Connectivity Kit
 
 <a name="top"></a>
 
