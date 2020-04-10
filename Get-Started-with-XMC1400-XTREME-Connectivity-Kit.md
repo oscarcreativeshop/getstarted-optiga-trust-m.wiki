@@ -56,7 +56,7 @@ The following interface/connection is done among the above components:
 
 #### Overall Setup
 
-![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/xtreme-connectivity-kit-5.png)
+![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/xtreme-connectivity-kit-.png)
 
 #### XMC1400 XTREME Kit
 
