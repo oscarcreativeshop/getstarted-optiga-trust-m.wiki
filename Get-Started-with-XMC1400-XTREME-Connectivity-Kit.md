@@ -8,7 +8,7 @@
 * [System Overview](#system-overview)
   * [Hardware Setup](#hardware-setup)
     * [Overall Setup](#overall-setup)
-    * [XMC1400 XTREME Connectivity Kit]
+    * [XMC1400 XTREME Connectivity Kit](#hardware-setup)
     * [OPTIGA™ Trust M esWiFi Feather Wing™]
     * [OPTIGA™ Trust M Feather Wing™]
 * [Using OPTIGA™ Trust M](#using-optiga-trust-m)
