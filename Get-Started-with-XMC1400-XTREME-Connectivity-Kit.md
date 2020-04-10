@@ -64,7 +64,13 @@ The following interface/connection is done among the above components:
 
 [Top](#top)
 
-#### OPTIGA™ Trust M Feather Wing
+#### OPTIGA™ Trust M esWiFi Feather Wing™
+
+The OPTIGA™ Trust M esWiFi Feather Wing™ is a Wi-Fi/BLE shield. The Module is the Inventek ISM4343-WBM-L54 (Based on Cypress CYW4343). It is equipped with the OPTIGA™ Trust M security chip. The OPTIGA™ Trust M esWiFi Feather Wing™ has two modes of operation: Stand Alone or driven by a Host Controller. For more information referent to the Extended User Guide ![]()
+
+![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/optiga-eswifi-features-io.png)
+
+#### OPTIGA™ Trust M Feather Wing™
 
 The OPTIGA™ Feather Wing™ board provide a standardized form factor that is compatible with Adafruit's Feather Wing™ alike boards,  allowing a ‘plug and play’ approach for easy prototyping.
 
@@ -72,7 +78,7 @@ The OPTIGA™ Feather Wing™ board provide a standardized form factor that is c
 
 The OPTIGA™ Feather Wing™ is equipped with OPTIGA™ Trust M security chip. It allows users to develop system solutions by combining Shield2Go with My IoT adapter and XMC.
 
-_Note: Ensure no voltage supplied to any of the pins exceeds the XMC1400 XTREME End-to-End Security Connectivity Kit abolsute maximum rating of 3.3 V._
+_Note: Ensure no voltage supplied to any of the pins exceeds the XMC1400 XTREME Connectivity Kit absolute maximum rating of 3.3 V._
 
 [Top](#top)
 
