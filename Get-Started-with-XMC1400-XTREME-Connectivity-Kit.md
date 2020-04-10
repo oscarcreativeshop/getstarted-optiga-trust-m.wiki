@@ -66,7 +66,7 @@ The following interface/connection is done among the above components:
 
 #### OPTIGA™ Trust M esWiFi Feather Wing™
 
-The OPTIGA™ Trust M esWiFi Feather Wing™ is a Wi-Fi/BLE shield. The Module is the Inventek ISM4343-WBM-L54 (Based on Cypress CYW4343). It is equipped with the OPTIGA™ Trust M security chip. The OPTIGA™ Trust M esWiFi Feather Wing™ has two modes of operation: Stand Alone or driven by a Host Controller. For more information referent to the Extended User Guide ![]()
+The OPTIGA™ Trust M esWiFi Feather Wing™ is a Wi-Fi/BLE shield. The Module is the Inventek ISM4343-WBM-L54 (Based on Cypress CYW4343). It is equipped with the OPTIGA™ Trust M security chip. The OPTIGA™ Trust M esWiFi Feather Wing™ has two modes of operation: Stand Alone or driven by a Host Controller. For more information referent to the [Extended User Guide]()
 
 ![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/optiga-eswifi-features-io.png)
 
