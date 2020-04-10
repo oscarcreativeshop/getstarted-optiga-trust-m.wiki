@@ -59,7 +59,7 @@ The following interface/connection is done among the above components:
 
 ![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/xtreme-connectivity-kit-5.png)
 
-#### XMC1400 XTREME Kit
+#### XMC1400 XTREME Connectivity Kit
 
 ![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/xmc1400-xtreme-features-io.png)
 
