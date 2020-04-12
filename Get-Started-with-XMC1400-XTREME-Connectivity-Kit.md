@@ -40,15 +40,15 @@ This section explains the basic components required for the system setup.
 ![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/xtreme-connectivity-kit-3.png)
 
 This system consists of the following components:
-1. XMC1400 XTREME Connectivity Kit from 
+1. XMC1400 XTREME Connectivity Kit 
     * The XMC1400 XTREME Connectivity Kit is an evaluation board with XMC1404 Microcontroller from Infineon. 
-    * It can connect to a WiFi access point or to a BLE device, using the OPTIGA™ Trust M esWiFi Feather Wing™.
-    * It is used as a reference platform acting as the Host controller.
+    * It can connect to a WiFi access point or to a BLE device, using the OPTIGA™ Trust M esWiFi Feather Wing™.It is compatible with Adafruit Feather Wing™ alike boards.
+    * It is used as a reference platform for IoT End-to-End Security and Connectivity.
     * It interacts with OPTIGA™ Trust M secure element via I2C.
 2. OPTIGA™ Trust M esWiFi Feather Wing™
-    * OPTIGA™ Trust M esWiFi Feather Wing™ contains the OPTIGA™ Trust M chip. It is compatible with Adafruit Feather Wing alike boards. It can act as a stand alone module or driven by a host controller.
+    * OPTIGA™ Trust M esWiFi Feather Wing™ contains the OPTIGA™ Trust M chip. It is compatible with Adafruit Feather Wing™ alike boards. It can act as a stand alone module or driven by a host controller.
 
-NOTE: For more information referent to the [Extended User Guide](https://github.com/oscarcreativeshop/optiga-trust-m-1/blob/master/documents/XMC1400_XTREME_Connectivity_Kit_Users_Guide_Rev-04-09-2020.pdf)  
+NOTE: For more information referent to the [Extended User Guide](https://github.com/oscarcreativeshop/optiga-trust-m-1/blob/master/documents/XMC1400_XTREME_Connectivity_Kit_Users_Guide_v1.10.pdf)  
 
 The following interface/connection is done among the above components:
     * Micro USB data cable (with Data line) from PC is connected to XMC to supply power.
@@ -69,7 +69,7 @@ The following interface/connection is done among the above components:
 
 #### OPTIGA™ Trust M esWiFi Feather Wing™
 
-The OPTIGA™ Trust M esWiFi Feather Wing™ is a Wi-Fi/BLE shield. It comes with the Inventek ISM4343-WBM-L54 wireless module (Based on Cypress CYW4343). It is equipped with the OPTIGA™ Trust M security chip. The OPTIGA™ Trust M esWiFi Feather Wing™ has two modes of operation: Stand Alone or driven by a Host Controller. For more information referent to the [Extended User Guide](https://github.com/oscarcreativeshop/optiga-trust-m-1/blob/master/documents/XMC1400_XTREME_Connectivity_Kit_Users_Guide_Rev-04-09-2020.pdf)
+The OPTIGA™ Trust M esWiFi Feather Wing™ is a Wi-Fi/BLE shield. It comes with the Inventek ISM4343-WBM-L54 wireless module (Based on Cypress CYW4343). It is equipped with the OPTIGA™ Trust M security chip. The OPTIGA™ Trust M esWiFi Feather Wing™ has two modes of operation: Stand Alone or driven by a Host Controller. For more information referent to the [Extended User Guide](https://github.com/oscarcreativeshop/optiga-trust-m-1/blob/master/documents/XMC1400_XTREME_Connectivity_Kit_Users_Guide_v1.10.pdf)
 
 ![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/optiga-eswifi-features-io.png)
 
@@ -79,7 +79,7 @@ The OPTIGA™ Feather Wing™ board provide a standardized form factor that is c
 
 ![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/optiga-feather-features-io.png)
 
-The OPTIGA™ Feather Wing™ is equipped with OPTIGA™ Trust M security chip. It allows users to develop system solutions by combining Shield2Go with My IoT adapter and XMC.
+The OPTIGA™ Feather Wing™ is equipped with OPTIGA™ Trust M security chip.
 
 _Note: Ensure no voltage supplied to any of the pins exceeds the XMC1400 XTREME Connectivity Kit absolute maximum rating of 3.3 V._
 
@@ -98,7 +98,7 @@ _Note: Ensure no voltage supplied to any of the pins exceeds the XMC1400 XTREME 
 * (optional) Build-in debugger on the board is sufficent enough for msot of use cases, however if you require more features we do recommend to use the [Segger Ozone J-Link debugger](https://www.segger.com/products/development-tools/ozone-j-link-debugger/) (the trial version is available)
 
 [Top](#top)
-## Using OPTIGA™ Trust M
+## Using the XMC1400 XTREME OPTIGA™ Trust M Connectivity Kit
 
 ### Quickstart
 
@@ -113,8 +113,7 @@ _Note: Ensure no voltage supplied to any of the pins exceeds the XMC1400 XTREME 
 
 #### Logger setup
 
-1. Connect OPTIGA™ Trust M Feather Wing to XMC1400 XTREME board using header P6.
-1. Connect the MikroClick™ ESP8266 WiFi module to XMC1400 XTREME board using MikroBus Header.
+1. Connect the OPTIGA™ Trust M esWiFi Feather Wing™ or the OPTIGA™ Trust M Feather Wing to XMC1400 XTREME board using header P6.
 1. Connect the XMC1400 XTREME board to the computer using a micro-usb cable.
 1. Verify the COM port assigned to the XMC1400 XTREME board.
 1. Open a Terminal window.
