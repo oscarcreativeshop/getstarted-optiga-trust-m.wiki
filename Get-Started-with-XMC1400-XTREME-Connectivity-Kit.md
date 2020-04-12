@@ -173,14 +173,16 @@ This section explains the steps to build and debug OPTIGA™ Trust M example app
 6. Browse to `<INSTALLDIR>\getstarted-optiga-trust-m` for Select root directory, select xmc1400-getstarted-optiga-trust-m and then click Finish. 
 7. Set example project as an active project by right-click on project and select **Set Active Project**
 8. Select the build configuration by right-click on example project and then select **Build Configurations** -> **Set Active** -> **Debug**.
-9. Build the project in debug configuration. It should be error free.
-10. Before launching the debugger, ensure that values are properly updated for variables like jlink_gdbserver and jlink_path. Navigate through **Window **-> **Preferences **-> **Run/Debug** -> **String Substitution** and update values if there is a need.
-11. Launch debugger for debug of example application by clicking on bug symbol.
+9. Within project go to: optiga-trust-m-1/externals/mbedtls/include/mbedtls
+10. Open config.h, and search for "MBEDTLS_AES_FEWER_TABLES". Uncomment #define MBEDTLS_AES_FEWER_TABLES and save.
+11. Build the project in debug configuration. It should be error free.
+12. Before launching the debugger, ensure that values are properly updated for variables like jlink_gdbserver and jlink_path. Navigate through **Window **-> **Preferences **-> **Run/Debug** -> **String Substitution** and update values if there is a need.
+13. Launch debugger for debug of example application by clicking on bug symbol.
 ![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/optiga_trust_m_howto_debug.png)
-12. Create a debug configuration and then click on Debug.
+14. Create a debug configuration and then click on Debug.
 ![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/XTREME1400_DAVE_Debug_1.png)
-13. If Window prompts to confirm the perspective switch, check the Remember my decision, and click yes.
-14. Start the debugger.
+15. If Window prompts to confirm the perspective switch, check the Remember my decision, and click yes.
+16. Start the debugger.
 ![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/XTREME1400_DAVE_Debug_2.png)
 15. Refer to the [Logger Setup section](#logger-setup) to setup the USB, but skip the "Reset the board" step
 
