@@ -108,7 +108,7 @@ _Note: Ensure no voltage supplied to any of the pins exceeds the XMC1400 XTREME 
 1. Run JFlashLite.exe from JLink installation folder. It shows a notice window. Click OK.
 1. Click on **Device** to select a target device
     1. Select Infineon as Manufacturer and Device as XMC1404-200, and then click OK
-1. Select hex file (`bin/xmc1400_optiga_example.hex`) to be flashed under **Data File** and click on **Program Device**. It then shows the programming progress window.
+1. Select hex file (`bin/xmc1400-getstarted-optiga-trust-m.hex`) to be flashed under **Data File** and click on **Program Device**. It then shows the programming progress window.
 1. Flash download completed
 
 #### Logger setup
@@ -167,8 +167,10 @@ This section explains the steps to build and debug OPTIGA™ Trust M example app
 
 1. Make the connections among XMC1400 XTREME Connectivity Kit, OPTIGA™ Trust M Feather Wing.
 2. Power up the kit by connecting Micro USB cable between PC and Debugger micro USB port (**X100** Port on the board)
-3. Import example application project into DAVE IDE, by navigating through **File** -> **Import**. In Import pop-up, select Existing Projects into Workspace under General and then click Next.
-4. Browse to `<INSTALLDIR>\xmc1400-getstarted-optiga-trust-m` for Select root directory, select xmc4800_optiga_example and then click Finish. 
+3. Set your working directory in the just cloned project ** getstarted-optiga-trust-m **
+4. Import example application project into DAVE IDE, by navigating through **File** -> **Import**. In Import pop-up, select Existing Projects into Workspace under General and then click Next.
+5. In options, choose "Select Root Directory" option.
+6. Browse to `<INSTALLDIR>\getstarted-optiga-trust-m` for Select root directory, select xmc1400-getstarted-optiga-trust-m and then click Finish. 
 5. Set example project as an active project by right-click on project and select **Set Active Project**
 6. Select the build configuration by right-click on example project and then select **Build Configurations** -> **Set Active** -> **Debug**.
 7. Build the project in debug configuration. It should be error free.
