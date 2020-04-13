@@ -199,7 +199,7 @@ The macro OPTIGA_LIB_ENABLE_LOGGING provides complete control to enable/disable 
 For Example,
 1. To enable logging for only COMMS layer, enable OPTIGA_LIB_ENABLE_COMMS_LOGGING and disable rest all layer macros.
 2. Build the project and run the project
-![](https://github.com/Infineon/Assets/raw/master/Pictures/optiga_trust_m_getstarted_logger.png)
+![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/optiga_trust_m_getstarted_logger.png)
 
 [Top](#top)
 ### Shielded Connection Control
