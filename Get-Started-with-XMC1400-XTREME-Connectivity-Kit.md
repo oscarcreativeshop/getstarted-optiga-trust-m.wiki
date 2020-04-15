@@ -48,7 +48,7 @@ This system consists of the following components:
 2. OPTIGA™ Trust M esWiFi Feather Wing™
     * OPTIGA™ Trust M esWiFi Feather Wing™ contains the OPTIGA™ Trust M chip. It is compatible with Adafruit Feather Wing™ alike boards. It can act as a stand alone module or driven by a host controller.
 
-NOTE: For more information referent to the [Extended User Guide](https://github.com/oscarcreativeshop/optiga-trust-m-1/blob/master/documents/XMC1400_XTREME_Connectivity_Kit_Users_Guide_v1.10.pdf)  
+NOTE: For more information referent to the [Extended User Guide](https://github.com/Infineon/optiga-trust-m/tree/master/documents/XMC1400_XTREME_Connectivity_Kit_Users_Guide_v1.10.pdf)  
 
 The following interface/connection is done among the above components:
     * Micro USB data cable (with Data line) from PC is connected to XMC to supply power.
@@ -69,7 +69,7 @@ The following interface/connection is done among the above components:
 
 #### OPTIGA™ Trust M esWiFi Feather Wing™
 
-The OPTIGA™ Trust M esWiFi Feather Wing™ is a Wi-Fi/BLE shield. It comes with the Inventek ISM4343-WBM-L54 wireless module (Based on Cypress CYW4343). It is equipped with the OPTIGA™ Trust M security chip. The OPTIGA™ Trust M esWiFi Feather Wing™ has two modes of operation: Stand Alone or driven by a Host Controller. For more information referent to the [Extended User Guide](https://github.com/oscarcreativeshop/optiga-trust-m-1/blob/master/documents/XMC1400_XTREME_Connectivity_Kit_Users_Guide_v1.10.pdf)
+The OPTIGA™ Trust M esWiFi Feather Wing™ is a Wi-Fi/BLE shield. It comes with the Inventek ISM4343-WBM-L54 wireless module (Based on Cypress CYW4343). It is equipped with the OPTIGA™ Trust M security chip. The OPTIGA™ Trust M esWiFi Feather Wing™ has two modes of operation: Stand Alone or driven by a Host Controller. For more information referent to the [Extended User Guide](https://github.com/Infineon/optiga-trust-m/tree/master/documents/XMC1400_XTREME_Connectivity_Kit_Users_Guide_v1.10.pdf)
 
 ![](https://github.com/Infineon/Assets/raw/master/Pictures/optiga-eswifi-features-io.png)
 
