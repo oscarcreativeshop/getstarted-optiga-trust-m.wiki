@@ -37,7 +37,7 @@ This section explains the basic components required for the system setup.
 
 ### System Overview
 
-![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/xtreme-connectivity-kit-3.png)
+![](https://github.com/Infineon/Assets/raw/master/Pictures/xtreme-connectivity-kit-3.png)
 
 This system consists of the following components:
 1. XMC1400 XTREME Connectivity Kit 
@@ -59,11 +59,11 @@ The following interface/connection is done among the above components:
 
 #### Overall Setup
 
-![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/xtreme-connectivity-kit-5.png)
+![](https://github.com/Infineon/Assets/raw/master/Pictures/xtreme-connectivity-kit-5.png)
 
 #### XMC1400 XTREME Connectivity Kit
 
-![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/xmc1400-xtreme-features-io.png)
+![](https://github.com/Infineon/Assets/raw/master/Pictures/xmc1400-xtreme-features-io.png)
 
 [Top](#top)
 
@@ -71,13 +71,13 @@ The following interface/connection is done among the above components:
 
 The OPTIGA™ Trust M esWiFi Feather Wing™ is a Wi-Fi/BLE shield. It comes with the Inventek ISM4343-WBM-L54 wireless module (Based on Cypress CYW4343). It is equipped with the OPTIGA™ Trust M security chip. The OPTIGA™ Trust M esWiFi Feather Wing™ has two modes of operation: Stand Alone or driven by a Host Controller. For more information referent to the [Extended User Guide](https://github.com/oscarcreativeshop/optiga-trust-m-1/blob/master/documents/XMC1400_XTREME_Connectivity_Kit_Users_Guide_v1.10.pdf)
 
-![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/optiga-eswifi-features-io.png)
+![](https://github.com/Infineon/Assets/raw/master/Pictures/optiga-eswifi-features-io.png)
 
 #### OPTIGA™ Trust M Feather Wing™
 
 The OPTIGA™ Feather Wing™ board provide a standardized form factor that is compatible with Adafruit's Feather Wing™ alike boards,  allowing a ‘plug and play’ approach for easy prototyping.
 
-![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/optiga-feather-features-io.png)
+![](https://github.com/Infineon/Assets/raw/master/Pictures/optiga-feather-features-io.png)
 
 The OPTIGA™ Feather Wing™ is equipped with OPTIGA™ Trust M security chip.
 
@@ -178,12 +178,12 @@ This section explains the steps to build and debug OPTIGA™ Trust M example app
 11. Build the project in debug configuration. It should be error free.
 12. Before launching the debugger, ensure that values are properly updated for variables like jlink_gdbserver and jlink_path. Navigate through **Window **-> **Preferences **-> **Run/Debug** -> **String Substitution** and update values if there is a need.
 13. Launch debugger for debug of example application by clicking on bug symbol.
-![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/optiga_trust_m_howto_debug.png)
+![](https://github.com/Infineon/Assets/raw/master/Pictures/Pictures/optiga_trust_m_howto_debug.png)
 14. Create a debug configuration and then click on Debug.
-![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/XTREME1400_DAVE_Debug_1.png)
+![](https://github.com/Infineon/Assets/raw/master/Pictures/XTREME1400_DAVE_Debug_1.png)
 15. If Window prompts to confirm the perspective switch, check the Remember my decision, and click yes.
 16. Start the debugger.
-![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/XTREME1400_DAVE_Debug_2.png)
+![](https://github.com/Infineon/Assets/raw/master/Pictures/XTREME1400_DAVE_Debug_2.png)
 15. Refer to the [Logger Setup section](#logger-setup) to setup the USB, but skip the "Reset the board" step
 
 [Top](#top)
@@ -199,7 +199,7 @@ The macro OPTIGA_LIB_ENABLE_LOGGING provides complete control to enable/disable 
 For Example,
 1. To enable logging for only COMMS layer, enable OPTIGA_LIB_ENABLE_COMMS_LOGGING and disable rest all layer macros.
 2. Build the project and run the project
-![](https://github.com/oscarcreativeshop/Assets/blob/master/Pictures/optiga_trust_m_getstarted_logger.png)
+![](https://github.com/Infineon/Assets/raw/master/Pictures/optiga_trust_m_getstarted_logger.png)
 
 [Top](#top)
 ### Shielded Connection Control
